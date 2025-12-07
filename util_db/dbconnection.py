@@ -6,7 +6,7 @@ class DBConnection:
         self.conn=mysql.connector.connect(
             host="localhost",
             user="root",
-            password="kaif&*9363",
+            password="yourpassword",
             database="appdb"
         )
         self.cursor=self.conn.cursor()

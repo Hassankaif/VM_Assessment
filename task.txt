@@ -1,0 +1,31 @@
+models/vehicle file
+create a vehicle class, initialize them using init() and use __str__ which returns string representationof vehicle and create table if not exists(once)
+
+util/dbconnection.py
+create  class  DBConnection to manage and  handle db connection and operations
+should have the following functions commit()  , get_cursor()--to get cursor object, close()--to close connection,
+
+repository/ vehicleManager.py
+create a VehicleManager class which has the following functions add_vehicle(), delete_vehicle(), update_vehicle_owner(), search_vehicle(), get_all_vehicles(), filter_vehicles_by_owner()
+
+exceptions/vehicle_not_found_exception.py
+custom exception to handle vehicle not found when vehicle_registrationNo or
+
+main.py
+create a main function which takes user input and calls the corresponding functions and runs until user wants to exit by inputing 7th option
+console ui with 7 menu options 
+1. add a vehicle
+2. delete a vehicle
+3. update a vehicle owner
+4. search a vehicle using brand and model
+5. get all vehicles
+6. filter vehicles by owner
+7. exit
+
+
+requirement.txt
+mysql-connector-python
+
+
+sql table
+vehicle(id int identity(1,1)- automatic id generating,registrationNo varchar(50),brand varchar(50),model varchar(50),owner varchar(50))
